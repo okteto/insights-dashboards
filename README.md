@@ -2,7 +2,7 @@
 A Prometheus scraper and collection of Grafana dashboards for Okteto Insights
 
 ## Sample Dashboards
-There are [several sample dashboards](https://www.okteto.com/docs/core/okteto-insights-dashboards/) to help you start exploring the data provided by Okteto Insights.
+There are [several sample dashboards](https://www.okteto.com/docs/admin/okteto-insights/) to help you start exploring the data provided by Okteto Insights.
 
 ## Installation: Deploy Prometheus for Metric Scraping and Grafana for Dashboard Visualization
 
@@ -10,7 +10,7 @@ The following sections outline deployment steps for setting up a Prometheus and 
 
 However, it's important to note that while the provided deployment solution is suitable for testing and development purposes, it may not be optimal for production scenarios.
 
-If deployed via Okteto, it will be protected by default via [Private endpoints](https://www.okteto.com/docs/core/endpoints/private-endpoints/), but if deployed standalone it will be accessible by anyone with network access.
+If deployed via Okteto, it will be protected by default via [Private endpoints](https://www.okteto.com/docs/application-environments/endpoints/private-endpoints/), but if deployed standalone it will be accessible by anyone with network access.
 
 For production deployments, consider adjusting the settings to fit your security, scalability and persistence requirements.
 
@@ -37,7 +37,7 @@ Before deploying with Okteto, make sure you have the following prerequisites:
 #### Deployment Steps
 
 1. Set up the `INSIGHTS_TOKEN` variable:
-   - Create the `INSIGHTS_TOKEN` variable as a user or admin [Okteto variable](https://www.okteto.com/docs/core/okteto-variables/).
+   - Create the `INSIGHTS_TOKEN` variable as a user or admin [Okteto variable](https://www.okteto.com/docs/application-environments/okteto-variables/).
    
 2. Run the deployment command or deploy the repository from the Okteto UI:
    ```bash
